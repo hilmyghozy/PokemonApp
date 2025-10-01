@@ -22,7 +22,7 @@ A React Native app that lists Pokemon from the PokeAPI, with persistent storage,
 ### Installation
 1. Clone the repository:
 	 ```sh
-	 git clone <your-repo-url>
+	 git clone https://github.com/hilmyghozy/PokemonApp
 	 cd PokemonApp
 	 ```
 2. Install dependencies:
